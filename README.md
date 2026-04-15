@@ -77,25 +77,17 @@ The dataset includes:
 
 ## 📎 Project Notebook
 
-👉 [Open Google Colab Notebook](https://colab.research.google.com/drive/1oWiYKx_E0agWNM_ed9Ixd3XZZOkP4NAa?usp=sharing)
+👉 [Google Colab Notebook](https://colab.research.google.com/drive/1oWiYKx_E0agWNM_ed9Ixd3XZZOkP4NAa?usp=sharing)
 
 --- 
 
 
----
 
 ## 📌 Future Improvements
 
 * Build predictive models for engagement 🔮
 * Add sentiment analysis on comments
 * Deploy as a web dashboard
-
----
-
-## 👨‍💻 Author
-
-**Sai**
-Software Engineer | Data Enthusiast 🚀
 
 ---
 
